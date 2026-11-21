@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Despliegue de monitos/Despliegue de monitos.vcxproj" />
+  <Project Path="Despliegue de monitos/Despliegue de monitos.vcxproj" Id="df925eb9-f8b3-4b30-8605-ec08d995f073" />
 </Solution>
