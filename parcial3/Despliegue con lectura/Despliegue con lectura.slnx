@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Despliegue con lectura/Despliegue con lectura.vcxproj" />
+  <Project Path="Despliegue con lectura/Despliegue con lectura.vcxproj" Id="9c3603fa-40ef-49c3-aef4-990c7bb7f28a" />
 </Solution>

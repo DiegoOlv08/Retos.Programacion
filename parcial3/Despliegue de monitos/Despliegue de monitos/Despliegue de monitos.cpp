@@ -1,11 +1,7 @@
-/*
- * Nombre:   Diego Alejandro Olvera Lira
- * Carrera:  Ingeniería en Sistemas Electrónicos
- * Escuela:  Universidad Politécnica de Tulancingo
- * Materia:  (completa aquí)
- * Trabajo:  2 - Despliega monitos sin ninguna función (todo en main)
- * Fecha:    (completa aquí)
- */
+//Diego Alejandro Olvera Lira
+//UPT Programacion Estructurada
+//Arturo Negrete
+//Despliegue de monitos en main
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -19,32 +15,60 @@ int main()
        Cada monito tiene 11 líneas. La barra invertida se escribe doble (\\). */
     const char* monitos[NUM_MONITOS][NUM_LINEAS] = {
         /* Monito 1: horca vacía */
-        { "   +-----+", "   |     |", "   |", "   |", "   |", "   |",
-          "   |", "   |", "   |", "   |", "===========" },
+        {
+          "  +-----------+", "  |           |", "  |",
+          "  |", "  |", "  |",
+          "  |", "  |", "  |",
+          "  |", "===================="
+        },
 
-          /* Monito 2: cabeza */
-          { "   +-----+", "   |     |", "   |     O", "   |", "   |", "   |",
-            "   |", "   |", "   |", "   |", "===========" },
+        /* Monito 2: cabeza */
+        {
+          "  +-----------+", "  |           |", "  |         .---.",
+          "  |         |o o|", "  |          \\=/", "  |",
+          "  |", "  |", "  |",
+          "  |", "===================="
+        },
 
-            /* Monito 3: torso */
-            { "   +-----+", "   |     |", "   |     O", "   |     |", "   |     |", "   |",
-              "   |", "   |", "   |", "   |", "===========" },
+        /* Monito 3: torso */
+        {
+          "  +-----------+", "  |           |", "  |         .---.",
+          "  |         |o o|", "  |          \\=/", "  |           Y",
+          "  |           :", "  |         [_|_]", "  |",
+          "  |", "===================="
+        },
 
-              /* Monito 4: un brazo */
-              { "   +-----+", "   |     |", "   |     O", "   |    /|", "   |     |", "   |",
-                "   |", "   |", "   |", "   |", "===========" },
+        /* Monito 4: un brazo */
+        {
+          "  +-----------+", "  |           |", "  |         .---.",
+          "  |         |o o|", "  |          \\=/", "  |        /  Y",
+          "  |       /   :", "  |         [_|_]", "  |",
+          "  |", "===================="
+        },
 
-                /* Monito 5: los dos brazos */
-                { "   +-----+", "   |     |", "   |     O", "   |    /|\\", "   |     |", "   |",
-                  "   |", "   |", "   |", "   |", "===========" },
+        /* Monito 5: los dos brazos */
+        {
+          "  +-----------+", "  |           |", "  |         .---.",
+          "  |         |o o|", "  |          \\=/", "  |        /  Y  \\",
+          "  |       /   :   \\", "  |         [_|_]", "  |",
+          "  |", "===================="
+        },
 
-                  /* Monito 6: una pierna */
-                  { "   +-----+", "   |     |", "   |     O", "   |    /|\\", "   |     |", "   |    /",
-                    "   |", "   |", "   |", "   |", "===========" },
+        /* Monito 6: una pierna */
+        {
+          "  +-----------+", "  |           |", "  |         .---.",
+          "  |         |o o|", "  |          \\=/", "  |        /  Y  \\",
+          "  |       /   :   \\", "  |         [_|_]", "  |          |",
+          "  |         _|", "===================="
+        },
 
-                    /* Monito 7: ahorcado completo */
-                    { "   +-----+", "   |     |", "   |     X", "   |    /|\\", "   |     |", "   |    / \\",
-                      "   |", "   |", "   |", "   |", "===========" }
+        /* Monito 7: ahorcado completo */
+        {
+          "  +-----------+", "  |           |", "  |         .---.",
+          "  |         |x x|", "  |          \\=/", "  |        /  Y  \\",
+          "  |       /   :   \\", "  |         [_|_]", "  |          | |",
+          "  |         _| |_", "===================="
+        }
     };
 
     /* Desplegar los monitos uno por uno */

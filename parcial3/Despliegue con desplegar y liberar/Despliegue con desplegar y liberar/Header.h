@@ -1,11 +1,3 @@
-/*
- * Nombre:   Diego Alejandro Olvera Lira
- * Carrera:  Ingeniería en Sistemas Electrónicos
- * Escuela:  Universidad Politécnica de Tulancingo
- * Materia:  (completa aquí)
- * Archivo:  monitos.h - Encabezado del trabajo 4
- * Fecha:    (completa aquí)
- */
 
 #ifndef MONITOS_H
 #define MONITOS_H

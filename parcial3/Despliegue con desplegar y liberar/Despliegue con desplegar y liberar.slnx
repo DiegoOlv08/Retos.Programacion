@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Despliegue con desplegar y liberar/Despliegue con desplegar y liberar.vcxproj" />
+  <Project Path="Despliegue con desplegar y liberar/Despliegue con desplegar y liberar.vcxproj" Id="11e7b6f3-4285-4fbb-9369-03b216eefba1" />
 </Solution>
